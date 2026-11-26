@@ -7,8 +7,8 @@
 <!-- Keine fremden Quellen: Schriften, Bilder und Skripte liegen alle hier -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Personalized Azimuthal Equidistant Map Poster | Elsewhere Maps</title>
-<meta name="description" content="Personalized world map poster in the azimuthal equidistant projection: centered on your place, with true distances and directions to every city. Round poster, aluminum or square print, plus the One Ocean Map (Spilhaus projection).">
-<meta name="keywords" content="azimuthal equidistant projection, azimuthal equidistant map, azimuthal projection poster, equidistant projection poster, personalized world map, custom world map poster, round world map, distance map, world map print, map centered on my city, aluminum map print, Spilhaus projection, One Ocean Map, ocean map poster, map gift">
+<meta name="description" content="Personalized world map poster in the azimuthal equidistant projection: centered on your place, with true distances and directions to every city. Round poster, aluminum or square print, plus the One Ocean Map (Spilhaus projection) and sat2art, country art prints made from real satellite pixels.">
+<meta name="keywords" content="azimuthal equidistant projection, azimuthal equidistant map, azimuthal projection poster, equidistant projection poster, personalized world map, custom world map poster, round world map, distance map, world map print, map centered on my city, aluminum map print, Spilhaus projection, One Ocean Map, ocean map poster, map gift, satellite art print, Sentinel-2 art, country wall art, abstract country poster">
 <meta name="author" content="Joseph Berkner">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#f3efe6">
@@ -210,6 +210,7 @@
   <div class="tabs" role="tablist" aria-label="Choose a map" data-i18n-aria="tabs_label">
     <button type="button" role="tab" id="tab-earth" aria-controls="panel-earth" data-tab="earth" aria-selected="true"><img src="img/tab_earth.png" alt="" width="64" height="64"><span class="tab-text"><span class="tab-name">The Earth Around You</span><span class="tab-sub" data-i18n="earth_kicker">Personalized world map</span></span></button>
     <button type="button" role="tab" id="tab-ocean" aria-controls="panel-ocean" data-tab="ocean" aria-selected="false" tabindex="-1"><img src="img/tab_ocean.png" alt="" width="64" height="64"><span class="tab-text"><span class="tab-name">One Ocean Map</span><span class="tab-sub" data-i18n="tab_ocean_sub">All oceans as one</span></span></button>
+    <button type="button" role="tab" id="tab-sat" aria-controls="panel-sat" data-tab="sat" aria-selected="false" tabindex="-1"><img src="img/tab_sat.png" alt="" width="64" height="64"><span class="tab-text"><span class="tab-name">sat2art</span><span class="tab-sub" data-i18n="tab_sat_sub">Countries in satellite pixels</span></span></button>
   </div>
 </section>
 
@@ -357,7 +358,51 @@
     </section>
   </div>
 
-  <!-- ------------------------------------------------------------ Vorteile (beide Produkte) -->
+
+  <!-- ------------------------------------------------------------ sat2art -->
+  <div id="panel-sat" class="panel" role="tabpanel" aria-labelledby="tab-sat" data-for="sat" hidden>
+    <section class="product">
+      <div class="product-media">
+        <img src="img/sat_poster.jpg" width="1200" height="1200" alt="Five sat2art prints of Germany in different styles on a living room wall, all made from real Sentinel-2 satellite pixels" data-i18n-alt="sat_alt">
+      </div>
+      <div class="product-text">
+        <div class="kicker" data-i18n="sat_kicker">Satellite art print</div>
+        <h2>sat2art</h2>
+        <p class="lead" data-i18n="sat_lead">Your country, pixel by pixel.</p>
+        <p data-i18n="sat_p1"></p>
+        <p data-i18n="sat_p2"></p>
+        <a class="btn etsy" data-etsy="sat2art" href="https://elsewheremaps.etsy.com" target="_blank" rel="noopener" data-i18n="shop_etsy">Shop on Etsy</a>
+      </div>
+    </section>
+
+    <section class="gallery carousel" aria-roledescription="carousel" aria-label="Pictures of sat2art" data-i18n-aria="gallery_sat">
+      <div class="track">
+        <figure><img src="img/sat_countries.jpg" width="1400" height="1400" alt="15 sat2art prints side by side: Germany, France, Spain, Italy, Switzerland, Austria, Belgium, the Netherlands, the United Kingdom, Ireland, Portugal, Sweden, the United States, Japan and New Zealand" data-i18n-alt="s1_alt" loading="lazy"><figcaption data-i18n="s1"></figcaption></figure>
+        <figure><img src="img/sat_how.jpg" width="1400" height="1400" alt="How a sat2art print is made: a cloud-free satellite map of Germany next to the finished print" data-i18n-alt="s2_alt" loading="lazy"><figcaption data-i18n="s2"></figcaption></figure>
+        <figure><img src="img/sat_places.jpg" width="1400" height="1400" alt="sat2art print of Germany with four marked pixels: Black Forest, Zugspitze, Cologne Cathedral and Tiergarten in Berlin" data-i18n-alt="s3_alt" loading="lazy"><figcaption data-i18n="s3"></figcaption></figure>
+        <figure><img src="img/sat_closeup.jpg" width="1400" height="1400" alt="sat2art print of Spain in soft patches of ochre, olive and green, with an enlarged detail" data-i18n-alt="s4_alt" loading="lazy"><figcaption data-i18n="s4"></figcaption></figure>
+        <figure><img src="img/sat_switzerland.jpg" width="1400" height="1400" alt="Five sat2art prints of Switzerland on a wall, with the white of glaciers and snow" data-i18n-alt="s5_alt" loading="lazy"><figcaption data-i18n="s5"></figcaption></figure>
+        <figure><img src="img/sat_japan.jpg" width="1400" height="1400" alt="Five sat2art prints of Japan in shades of green on a living room wall" data-i18n-alt="s6_alt" loading="lazy"><figcaption data-i18n="s6"></figcaption></figure>
+      </div>
+      <button type="button" class="car-nav prev" aria-label="Previous picture" data-i18n-aria="car_prev">&#8249;</button>
+      <button type="button" class="car-nav next" aria-label="Next picture" data-i18n-aria="car_next">&#8250;</button>
+      <div class="dots"></div>
+    </section>
+
+    <section class="card details" aria-labelledby="sdet-h">
+      <h2 id="sdet-h" data-i18n="od_h">Details</h2>
+      <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
+      <ul>
+        <li><h3 data-i18n="sd1_h"></h3><p data-i18n="sd1_p"></p></li>
+        <li><h3 data-i18n="sd2_h"></h3><p data-i18n="sd2_p"></p></li>
+        <li><h3 data-i18n="sd3_h"></h3><p data-i18n="sd3_p"></p></li>
+        <li><h3 data-i18n="sd4_h"></h3><p data-i18n="sd4_p"></p></li>
+      </ul>
+      <p class="note" data-i18n="sat_credit">Contains modified Copernicus Sentinel-2 data 2025/2026.</p>
+    </section>
+  </div>
+
+  <!-- ------------------------------------------------------------ Vorteile (alle Produkte) -->
   <section class="card benefits" aria-labelledby="ben-h">
     <h2 id="ben-h" data-i18n="ben_h">Why Elsewhere Maps</h2>
     <div class="ornament" aria-hidden="true"><span></span><i></i><span></span></div>
@@ -366,6 +411,7 @@
       <li><h3 data-i18n="b2_h"></h3><p data-i18n="b2_p"></p></li>
       <li data-for="earth"><h3 data-i18n="b3_h"></h3><p data-i18n="b3_p"></p></li>
       <li data-for="ocean" hidden><h3 data-i18n="bo3_h"></h3><p data-i18n="bo3_p"></p></li>
+      <li data-for="sat" hidden><h3 data-i18n="bs3_h"></h3><p data-i18n="bs3_p"></p></li>
       <li><h3 data-i18n="b4_h"></h3><p data-i18n="b4_p"></p></li>
     </ul>
     <a class="btn etsy" data-etsy="shop" href="https://elsewheremaps.etsy.com" target="_blank" rel="noopener" data-i18n="visit_shop">Visit the shop on Etsy</a>

@@ -17,8 +17,9 @@ const ETSY = {
   earthAluUS: "https://elsewheremaps.etsy.com/listing/4611167706/the-earth-around-you-round-metal-wall",        // Round Aluminum (USA, Square Signs)
   earthSquare: "https://elsewheremaps.etsy.com/listing/4611210004/the-earth-around-you-square-poster-of",       // Square Poster (weltweit, Gelato)
   oneOcean: "",        // leer = Shop (bewusst: Shop-Link zählt für Share & Save genauso)
+  sat2art: "https://www.etsy.com/shop/ElsewhereMaps?section_id=61667651",   // Shop-Abschnitt Sat2Art (gern durch Share-&-Save-Link ersetzen)
 };
-const PRODUCTS = ["earth", "ocean"];
+const PRODUCTS = ["earth", "ocean", "sat"];
 
 const LANGS = ["en", "de", "fr", "es"];
 let UI = "en";
