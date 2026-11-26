@@ -109,8 +109,10 @@ function initAbout() {
 
 // ---------------------------------------------------------------- Film: stumm abspielen, solange er sichtbar ist
 function initFilm() {
-  const v = document.querySelector(".film video");
-  if (!v || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;   // dann nur auf Klick
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;   // dann nur auf Klick
+  document.querySelectorAll(".film video").forEach(initOneFilm);   // ein Film je Produkt
+}
+function initOneFilm(v) {
   let userPaused = false;
   v.addEventListener("pause", () => { if (!v.dataset.auto) userPaused = true; delete v.dataset.auto; });
   v.addEventListener("play", () => { userPaused = false; });
