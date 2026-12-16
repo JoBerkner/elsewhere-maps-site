@@ -18,8 +18,15 @@ const ETSY = {
   earthSquare: "https://elsewheremaps.etsy.com/listing/4611210004/the-earth-around-you-square-poster-of",       // Square Poster (weltweit, Gelato)
   oneOcean: "",        // leer = Shop (bewusst: Shop-Link zählt für Share & Save genauso)
   sat2art: "https://www.etsy.com/shop/ElsewhereMaps?section_id=61667651",   // Shop-Abschnitt Sat2Art (gern durch Share-&-Save-Link ersetzen)
+  oneLandmass: "https://elsewheremaps.etsy.com/listing/4641681484/one-landmass-world-map-poster-dymaxion",
+  spaceflowers: "https://www.etsy.com/shop/ElsewhereMaps?section_id=61818685",  // Shop-Abschnitt Spaceflowers
+  sf_earth: "https://elsewheremaps.etsy.com/listing/4631448793/earth-spaceflower-poster-planet-map",
+  sf_moon: "https://elsewheremaps.etsy.com/listing/4631469155/moon-spaceflower-poster-planet-map",
+  sf_mars: "https://elsewheremaps.etsy.com/listing/4631477448/mars-spaceflower-poster-planet-map",
+  sf_jupiter: "https://elsewheremaps.etsy.com/listing/4631478164/jupiter-spaceflower-poster-planet-map",
+  sf_mercury: "https://elsewheremaps.etsy.com/listing/4631465199/mercury-spaceflower-poster-planet-map",
 };
-const PRODUCTS = ["earth", "ocean", "sat"];
+const PRODUCTS = ["earth", "ocean", "land", "sat", "flower"];
 
 const LANGS = ["en", "de", "fr", "es"];
 let UI = "en";

@@ -279,3 +279,41 @@ body[data-product="sat"] .ornament { width: 120px; height: 12px; margin: 12px au
   background: linear-gradient(90deg, #45604a 0 20%, #7c8c6a 20% 40%, #c9b394 40% 60%, #a59a83 60% 80%, #5b7d52 80% 100%); border-radius: 2px; }
 body[data-product="sat"] .product .lead { font-size: 22px; letter-spacing: .04em; font-weight: 300; }
 body[data-product="sat"] .brand { letter-spacing: .24em; }
+
+/* One Landmass Map: weisses Posterpapier, Braun des Titels, Crimson Text wie auf dem Poster */
+body[data-product="land"] {
+  --bg: #f7f5f0; --card: #fdfcf9; --ink: #2f2a20; --muted: #665e4d; --line: #ded6c4; --soft: #eee8da;
+  --accent: #5c5236; --accent-ink: #f7f5f0; --kicker: #85765a; --focus: #5c5236;
+  --shadow: rgba(60,50,30,.13); --hand: #8a5a2b;
+  --head: "Crimson Text", Georgia, serif; --head-case: none; --head-track: .01em; --head-weight: 600;
+  --lead-font: "Crimson Text", Georgia, serif;
+}
+body[data-product="land"] h2 { font-size: clamp(30px, 5vw, 46px); }
+body[data-product="land"] h3 { font-size: 22px; }
+body[data-product="land"] .kicker { letter-spacing: .22em; font-weight: 600; }
+body[data-product="land"] .product .lead { font-size: 26px; font-style: italic; font-weight: 400; }
+body[data-product="land"] .product-media img { max-height: 760px; width: auto; margin: 0 auto; }
+body[data-product="land"] .ornament span, body[data-product="land"] .ornament i { display: none; }
+body[data-product="land"] .ornament { width: 260px; height: 14px; margin: 12px auto;
+  background: url("img/land_band.png") center / contain no-repeat; }   /* Gebirgsband unter dem Titel der One Landmass Map */
+.land-label { display: block; margin: 4px 0 16px; }
+.land-label img { width: min(300px, 70vw); height: auto; display: block; }
+
+/* Spaceflowers: Weltraumschwarz, Sandton der farbigen Mitte, Poiret One wie die Namen auf den Postern */
+@font-face { font-family: "Poiret One"; src: url("fonts/PoiretOne-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+body[data-product="flower"] {
+  --bg: #07080c; --card: #12141b; --ink: #ece7dd; --muted: #aca69b; --line: rgba(236,231,221,.18); --soft: rgba(236,231,221,.1);
+  --accent: #d8c6a2; --accent-ink: #0b0c10; --kicker: #cdb78d; --focus: #d8c6a2;
+  --shadow: rgba(0,0,0,.55); --hand: #e6b98c;
+  --head: "Poiret One", "Avenir Next", system-ui, sans-serif; --head-case: uppercase; --head-track: .2em; --head-weight: 400;
+  --lead-font: "Poiret One", "Avenir Next", system-ui, sans-serif;
+}
+body[data-product="flower"] { background: radial-gradient(ellipse 120% 700px at 50% 0, #161a26 0%, #07080c 100%) no-repeat, #07080c; }
+body[data-product="flower"] h2, body[data-product="flower"] h3, body[data-product="flower"] .kicker { font-weight: 600; }
+body[data-product="flower"] .product .lead { font-size: 24px; letter-spacing: .06em; }
+body[data-product="flower"] .ornament span { width: 90px; background: var(--muted); }
+body[data-product="flower"] .ornament i::after { display: none; }
+body[data-product="flower"] .ornament i::before { content: "\2731"; background: none; inset: 0; height: auto; font-style: normal; font-size: 13px; line-height: 18px; text-align: center; color: var(--ink); }
+.v-grid.one { grid-template-columns: minmax(0, 560px); justify-content: center; }
+.v-grid.one .v-group { padding-top: 12px; }
+.v-grid.one .v-group ul { border-top: 0; }
