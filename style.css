@@ -317,3 +317,27 @@ body[data-product="flower"] .ornament i::before { content: "\2731"; background: 
 .v-grid.one { grid-template-columns: minmax(0, 560px); justify-content: center; }
 .v-grid.one .v-group { padding-top: 12px; }
 .v-grid.one .v-group ul { border-top: 0; }
+
+/* Vinyl Music Map: Papier und Terrakotta wie im Konfigurator, Playfair Display und Jost, kleine Schallplatte als Schmuck */
+@font-face { font-family: "Playfair Display"; src: url("fonts/PlayfairDisplay.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Jost"; src: url("fonts/Jost.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+body[data-product="vinyl"] {
+  --bg: #f6f2ea; --card: #fcfaf6; --ink: #1d1b19; --muted: #5f5850; --line: #e0d8ca; --soft: #ece5d8;
+  --accent: #c24a35; --accent-ink: #fcfaf6; --kicker: #b4503c; --focus: #c24a35;
+  --shadow: rgba(40,30,20,.13); --hand: #c24a35;
+  --head: "Playfair Display", Georgia, serif; --head-case: none; --head-track: 0; --head-weight: 700;
+  --body: "Jost", "Avenir Next", system-ui, sans-serif;
+  --lead-font: "Playfair Display", Georgia, serif;
+}
+body[data-product="vinyl"] h2 { font-size: clamp(30px, 5vw, 46px); }
+body[data-product="vinyl"] h3 { font-size: 21px; }
+body[data-product="vinyl"] .kicker { font-family: "Jost", system-ui, sans-serif; letter-spacing: .22em; font-weight: 500; }
+body[data-product="vinyl"] .product .lead { font-size: 25px; font-style: italic; font-weight: 400; }
+body[data-product="vinyl"] .product-media img { max-height: 760px; width: auto; margin: 0 auto; }
+body[data-product="vinyl"] .brand { letter-spacing: .08em; font-size: 18px; }
+body[data-product="vinyl"] .ornament span { width: 90px; }
+body[data-product="vinyl"] .ornament i { width: 40px; }
+body[data-product="vinyl"] .ornament i::before { left: 11px; right: 11px; top: 0; height: 18px; border-radius: 50%; background: var(--ink); }
+body[data-product="vinyl"] .ornament i::after { left: 17px; top: 6px; bottom: auto; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+body[data-product="vinyl"] .hero h1 { letter-spacing: .03em; }

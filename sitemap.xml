@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://elsewhere-maps.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://elsewhere-maps.com/?ui=en"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://elsewhere-maps.com/?ui=de"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://elsewhere-maps.com/?ui=fr"/>
@@ -24,10 +24,12 @@
     <image:image><image:loc>https://elsewhere-maps.com/img/flower_styles.jpg</image:loc><image:title>Spaceflowers styles: coloured centre or true colours, 6 or 12 petals</image:title></image:image>
     <image:image><image:loc>https://elsewhere-maps.com/img/sat_poster.jpg</image:loc><image:title>sat2art: country art prints made from real Sentinel-2 satellite pixels</image:title></image:image>
     <image:image><image:loc>https://elsewhere-maps.com/img/sat_countries.jpg</image:loc><image:title>sat2art prints of 15 countries, every colour from the satellite</image:title></image:image>
+    <image:image><image:loc>https://elsewhere-maps.com/img/vinyl_mockup.jpg</image:loc><image:title>Vinyl Music Map: personalized world map as a record with your places and songs</image:title></image:image>
+    <image:image><image:loc>https://elsewhere-maps.com/img/vinyl_examples.jpg</image:loc><image:title>Vinyl Music Map examples in different colours and map styles</image:title></image:image>
   </url>
   <url>
     <loc>https://elsewhere-maps.com/?ui=en</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://elsewhere-maps.com/?ui=en"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://elsewhere-maps.com/?ui=de"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://elsewhere-maps.com/?ui=fr"/>
@@ -36,7 +38,7 @@
   </url>
   <url>
     <loc>https://elsewhere-maps.com/?ui=de</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://elsewhere-maps.com/?ui=en"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://elsewhere-maps.com/?ui=de"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://elsewhere-maps.com/?ui=fr"/>
@@ -45,7 +47,7 @@
   </url>
   <url>
     <loc>https://elsewhere-maps.com/?ui=fr</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://elsewhere-maps.com/?ui=en"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://elsewhere-maps.com/?ui=de"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://elsewhere-maps.com/?ui=fr"/>
@@ -54,7 +56,7 @@
   </url>
   <url>
     <loc>https://elsewhere-maps.com/?ui=es</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://elsewhere-maps.com/?ui=en"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://elsewhere-maps.com/?ui=de"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://elsewhere-maps.com/?ui=fr"/>
