@@ -25,8 +25,9 @@ const ETSY = {
   sf_mars: "https://elsewheremaps.etsy.com/listing/4631477448/mars-spaceflower-poster-planet-map",
   sf_jupiter: "https://elsewheremaps.etsy.com/listing/4631478164/jupiter-spaceflower-poster-planet-map",
   sf_mercury: "https://elsewheremaps.etsy.com/listing/4631465199/mercury-spaceflower-poster-planet-map",
+  vinylMap: "https://elsewheremaps.etsy.com/listing/4649585090",   // Vinyl Music Map (seit 27.12.2026)
 };
-const PRODUCTS = ["earth", "ocean", "land", "sat", "flower"];
+const PRODUCTS = ["earth", "ocean", "land", "sat", "flower", "vinyl"];
 
 const LANGS = ["en", "de", "fr", "es"];
 let UI = "en";
