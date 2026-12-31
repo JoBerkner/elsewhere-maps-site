@@ -341,3 +341,5 @@ body[data-product="vinyl"] .ornament i::before { left: 11px; right: 11px; top: 0
 body[data-product="vinyl"] .ornament i::after { left: 17px; top: 6px; bottom: auto; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 body[data-product="vinyl"] .hero h1 { letter-spacing: .03em; }
+body[data-product="vinyl"] .hero h1 { display: inline-block; padding: 0 .2em; margin-left: auto; margin-right: auto;
+  background: url("img/vinyl_pinsel.svg") center / 100% 100% no-repeat; }   /* Pinsel-Unterlegung wie die Überschriften der Etsy-Bilder */
